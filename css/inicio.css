@@ -1,0 +1,184 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "PietraFonte", Georgia, Arial, sans-serif;
+    background: #087F9B;
+    color: #00465D;
+}
+
+
+/* =====================================
+   PÁGINA INICIAL
+===================================== */
+
+.pagina-inicial {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(245, 201, 67, 0.15),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #084c5b,
+            #00465D
+        );
+}
+
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.conteudo {
+    max-width: 600px;
+    animation: aparecer 1s ease;
+}
+
+
+/* =====================================
+   FOTO DE PERFIL
+===================================== */
+
+.foto-perfil img {
+    width: 230px;
+    height: 230px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    border: 7px solid #FFFFFF;
+
+    box-shadow: 0 8px 20px rgba(0, 70, 93, 0.20);
+
+    margin-bottom: 25px;
+
+    transition: 0.4s;
+}
+
+.foto-perfil img:hover {
+    transform: scale(1.07);
+    border-color: #F5C943;
+}
+
+
+/* =====================================
+   TEXTOS
+===================================== */
+
+.destaque {
+    color: #F5C943;
+
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 45px;
+    margin: 15px 0;
+
+    color: #FFFFFF;
+}
+
+h1 span {
+    color: #F5C943;
+}
+
+h2 {
+    font-size: 20px;
+
+    color: #BDEBF0;
+    font-weight: normal;
+}
+
+.descricao {
+    color: #FFFFFF;
+
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   BOTÃO
+===================================== */
+
+.botao {
+    display: inline-block;
+
+    padding: 13px 28px;
+
+    background: #0481aa;
+    color: #FFFFFF;
+
+    border: 2px solid #F5C943;
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #F5C943;
+    color: #00465D;
+
+    transform: translateY(-4px) scale(1.04);
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    margin-top: 35px;
+
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .foto-perfil img {
+        width: 190px;
+        height: 190px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+}
